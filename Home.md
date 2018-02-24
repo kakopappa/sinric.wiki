@@ -1,4 +1,9 @@
 Welcome to the sinric wiki!
 
 Support devices
-TV 
+* TV 
+* Speaker
+* Window Shutters
+* Thermostat
+* Switch
+* Light
