@@ -1,19 +1,12 @@
 Welcome to the sinric wiki!
 
 Support devices
-* TV 
+* TV / Speaker
  1. Alexa.PowerController
  2. Alexa.PlaybackController
  3. Alexa.InputController
  4. Alexa.Speaker
  5. Alexa.StepSpeaker
-
-* Speaker
-  1. Alexa.PowerController
-  2. Alexa.PlaybackController
-  3. Alexa.InputController
-  4. Alexa.Speaker
-  5. Alexa.StepSpeaker
 
 * Window Shutters
  1. Alexa.PowerController
