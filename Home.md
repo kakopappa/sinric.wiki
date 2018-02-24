@@ -2,33 +2,33 @@ Welcome to the sinric wiki!
 
 Support devices
 * TV 
- Alexa.PowerController
- Alexa.PlaybackController
- Alexa.InputController
- Alexa.Speaker
- Alexa.StepSpeaker
+ 1. Alexa.PowerController
+ 2. Alexa.PlaybackController
+ 3. Alexa.InputController
+ 4. Alexa.Speaker
+ 5. Alexa.StepSpeaker
 
 * Speaker
-  Alexa.PowerController
-  Alexa.PlaybackController
-  Alexa.InputController
-  Alexa.Speaker
-  Alexa.StepSpeaker
+  1. Alexa.PowerController
+  2. Alexa.PlaybackController
+  3. Alexa.InputController
+  4. Alexa.Speaker
+  5. Alexa.StepSpeaker
 
 * Window Shutters
- Alexa.PowerController
- Alexa.ChannelController
+ 1. Alexa.PowerController
+ 2. Alexa.ChannelController
  
 * Thermostat
- Alexa.PowerController
- Alexa.ThermostatController
- Alexa.TemperatureSensor
+ 1. Alexa.PowerController
+ 2. Alexa.ThermostatController
+ 3. Alexa.TemperatureSensor
  
 * Switch
- Alexa.PowerController
+ 1. Alexa.PowerController
  
 * Light
- Alexa.PowerController
- Alexa.ColorTemperatureController
- Alexa.ColorController
- Alexa.BrightnessController
+ 1. Alexa.PowerController
+ 2. Alexa.ColorTemperatureController
+ 3. Alexa.ColorController
+ 4. Alexa.BrightnessController
