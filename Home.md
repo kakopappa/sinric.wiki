@@ -1,4 +1,8 @@
-Welcome to the sinric wiki!
+Welcome to the Sinric wiki!
+
+For example codes, please refer https://github.com/kakopappa/sinric
+
+These are the supported devices and their capabilities.
 
 Support devices
 * TV / Speaker
