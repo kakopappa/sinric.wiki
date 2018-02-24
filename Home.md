@@ -6,7 +6,7 @@ These are the supported devices and their capabilities.
 
 Support devices
 * TV / Speaker
- 1. Alexa.PowerController
+ 1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
  2. Alexa.PlaybackController
  3. Alexa.InputController
  4. Alexa.Speaker
