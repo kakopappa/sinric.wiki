@@ -15,6 +15,7 @@ Support devices
 * Window Shutters
  1. Alexa.PowerController
  2. Alexa.ChannelController
+ 3. Alexa.PercentageController 
  
 * Thermostat
  1. Alexa.PowerController
