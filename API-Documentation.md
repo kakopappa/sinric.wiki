@@ -10,8 +10,8 @@ Request :
   --form password=<password>`
  
 Parameters :
-  <email> = sinric login email
-  <password> = sinric password
+  < email > = sinric login email
+  < password > = sinric password
 
 Response :
   
