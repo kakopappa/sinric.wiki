@@ -38,7 +38,7 @@ Response :
   `--header 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \`
 
 Parameters:
-   <token> from login response
+   < token > from login response
 
 Response:
 
