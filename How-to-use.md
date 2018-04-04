@@ -1,4 +1,4 @@
-1. Register for an account if you do not have one (Use Chrome, FireFox)
+1. Goto [Sinric.com](https://sinric.com/) Register for an account if you do not have one (Use Chrome, FireFox)
 
 2. Login and create a smart home device
 
