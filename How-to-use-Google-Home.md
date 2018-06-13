@@ -81,10 +81,12 @@ This will deploy and now you can start testing
 
 22. Click login. Now you should be presented with link successful message.
 
-23. Google Home Graph (Optional but important).
+23. **Google Home Graph (Optional but important).**
 Every time when you add a new device or remove an existing device Sinric must notify Google about the change via "Request Sync" command. For Sinric to contact Google it requires an API key from Google. 
 
 https://developers.google.com/actions/smarthome/create-app#agentUserId go to "Request Sync" section. Complete the steps mentioned there and update Sinric's Google HomeGraph API section that is available in the home page.
+
+**Without this when you add or remove a device, you must unlink the account and relink the account to work proprtly**
 
 
 
