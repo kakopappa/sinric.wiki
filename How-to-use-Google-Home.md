@@ -70,8 +70,16 @@ Click Done.
 
 This will deploy and now you can start testing 
 
+19. Open your **Google Home** mobile app. If you do not have it you must install it. Go to **Home Control** and click Add
+![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17.png)
 
+20. Now you should see **Sinric** 
+![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step18.png)
 
+21. Click on **Sinric**. Use your sinric.com credentials to login.
+![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step19.png)
+
+22. Done. 
 
 
 
