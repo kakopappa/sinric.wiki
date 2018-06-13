@@ -44,6 +44,7 @@ How to use Google Home
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step13.png)
 
 14. Paste it accordingly and click next
+Note: If you have not generated keys already, click Generate button to generate keys
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step10.png)
 
 Authorization URL: https://google.sinric.com/oauth
