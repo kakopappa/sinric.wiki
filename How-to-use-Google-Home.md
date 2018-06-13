@@ -28,7 +28,7 @@ How to use Google Home
 
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step6-1.png)
 
-9. Name it **Sinric**
+9. Name it **Sinric**. Click Save (upper right)
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step7.png)
 
 10. Click "Setup Account Linking"
