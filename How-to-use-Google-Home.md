@@ -34,6 +34,40 @@ How to use Google Home
 10. Click "Setup Account Linking"
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step6-2.png)
 
+11. Select **No**
+![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step8.png)
+
+12. Select **OAuth** and **Autherization Code**
+![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step9.png)
+
+13. Copy **Client ID** and **Client Secret** from Sinric website
+![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step13.png)
+
+14. Paste it accordingly and click next
+![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step10.png)
+
+Authorization URL: https://google.sinric.com/oauth
+
+Token URL: https://google.sinric.com/token
+
+15. Enter **user**. Click next
+![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step11.png)
+
+16. Enter **test**. Click Save
+![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step12.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
