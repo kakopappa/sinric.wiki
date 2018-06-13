@@ -55,10 +55,20 @@ Token URL: https://google.sinric.com/token
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step11.png)
 
 16. Enter **test**. Click Save
-![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step12.png)
+![Sinric Step 16](https://github.com/kakopappa/sinric/blob/master/google_home_images/step12.png)
 
+17. Select **Actions** under **Build** from left hand menu. Click **Add your first action**
+![Sinric Step 17](https://github.com/kakopappa/sinric/blob/master/google_home_images/step14.png)
 
+18. Enter: https://sinric.com/api/v1/googlehome/event
+![Sinric Step 18](https://github.com/kakopappa/sinric/blob/master/google_home_images/step15.png)
 
+Click Done.
+
+19. Click Test
+![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step16.png)
+
+This will deploy and now you can start testing 
 
 
 
