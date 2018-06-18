@@ -16,7 +16,7 @@ How to use Google Home
 
 ![Sinric Step 5](https://github.com/kakopappa/sinric/blob/master/google_home_images/step3.png)
 
-6. Now you are in the home screen. Click **Home Control**
+6. Now you are on the home screen. Click **Home Control**
 
 ![Sinric Step 6](https://github.com/kakopappa/sinric/blob/master/google_home_images/step4.png)
 
@@ -76,10 +76,10 @@ This will deploy and now you can start testing
 20. Now you should see **Sinric** 
 ![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step18.png)
 
-21. Click on **Sinric**. Use your sinric.com credentials to login.
+21. Click on **Sinric**. Use your sinric.com credentials to log in.
 ![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step19.png)
 
-22. Click login. Now you should be presented with link successful message.
+22. Click Login. Now you should be presented with link successful message.
 
 23. Here is how to connect and control example for ESP devices.
 https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_switch_example.ino
@@ -87,9 +87,14 @@ https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_swi
 24. **Google Home Graph (Optional but important).**
 Every time when you add a new device or remove an existing device in Sinric, Sinric must notify the Google about the change via "Request Sync" command. For Sinric to contact Google it requires an API key from Google. 
 
-https://developers.google.com/actions/smarthome/create-app#agentUserId go to "Request Sync" section. Complete the steps mentioned there and update Sinric's Google HomeGraph API section that is available on the home page.
+https://developers.google.com/actions/smarthome/create-app#agentUserId go to "Request Sync" section. Complete the steps mentioned there and update Sinric's Google HomeGraph API section that is available on the homepage.
 
-**Without this when you add or remove a device, you must unlink the account and relink the account to work properly**
+**Without this when you add or remove a device you must sync in order to see the change you made in the Google Home app** to do that
+
+1. You must unlink the account and relink the account. 
+2. You can ask Google Home to sync eg: "hey, google sync my devices"
+
+
 
 
 
