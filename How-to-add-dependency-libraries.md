@@ -2,6 +2,6 @@
 
 Download the zip file from https://github.com/bblanchon/ArduinoJson/releases/tag/v5.13.2
 
-Sketch - Include Library -> Add Zip Library
+Arduino IDE -> Sketch - Include Library -> Add Zip Library
 
  
