@@ -81,6 +81,8 @@ This will deploy and now you can start testing
 
 22. Click Login. Now you should be presented with link successful message.
 
+**If you receive redirect error blah blah That's all we know.** Click Done. Login again then you will see success .
+
 23. Here is how to connect and control example for ESP devices.
 https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_switch_example.ino
 
