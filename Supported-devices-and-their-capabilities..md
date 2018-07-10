@@ -9,7 +9,7 @@ _Alexa_
    "supportedOperations":[Play,Pause,Stop,StartOver,Previous,Next,Rewind,FastForward]
  3. [Alexa.InputController](https://developer.amazon.com/docs/device-apis/alexa-inputcontroller.html)
  4. [Alexa.Speaker](https://developer.amazon.com/docs/device-apis/alexa-speaker.html)
- 5. Alexa.StepSpeaker(https://developer.amazon.com/docs/device-apis/alexa-stepspeaker.html)
+ 5. [Alexa.StepSpeaker] (https://developer.amazon.com/docs/device-apis/alexa-stepspeaker.html)
 
 _Google Home_
 1.  [action.devices.types.SWITCH] (https://developers.google.com/actions/smarthome/guides/switch)
