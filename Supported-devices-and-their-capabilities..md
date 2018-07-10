@@ -50,7 +50,7 @@ _Alexa_
  4. [Alexa.TemperatureSensor](https://developer.amazon.com/docs/device-apis/alexa-temperaturesensor.html)
 
 _Google Home_ 
-1. [action.devices.types.THERMOSTAT] (https://developers.google.com/actions/smarthome/guides/thermostat)
+1. [action.devices.types.THERMOSTAT](https://developers.google.com/actions/smarthome/guides/thermostat)
 
 Supported traits: action.devices.traits.TemperatureSetting, action.devices.traits.OnOff,
 action.devices.traits.TemperatureControl
