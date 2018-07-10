@@ -1,7 +1,8 @@
 
 Support devices
 
-* TV 
+* TV
+
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
  2. [Alexa.PlaybackController](https://developer.amazon.com/docs/device-apis/alexa-playbackcontroller.html)
