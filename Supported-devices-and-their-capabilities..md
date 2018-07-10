@@ -1,7 +1,7 @@
 
 Support devices
 
-* TV
+* **TV**
 
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
@@ -16,7 +16,7 @@ _Google Home_
 
 Supported traits: action.devices.traits.OnOff,
 
-* Speaker
+* **Speaker**
 
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
@@ -29,7 +29,7 @@ _Alexa_
 _Google Home_
 1.  [action.devices.types.SWITCH](https://developers.google.com/actions/smarthome/guides/switch)
 
-* Window Shutters
+* **Window Shutters**
 
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
@@ -41,7 +41,7 @@ _Google Home_
 
 Supported traits: action.devices.traits.OnOff, action.devices.traits.StartStop
 
-* Thermostat
+* **Thermostat**
 
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
@@ -55,7 +55,7 @@ _Google Home_
 Supported traits: action.devices.traits.TemperatureSetting, action.devices.traits.OnOff,
 action.devices.traits.TemperatureControl
 
-* Switch
+* **Switch**
 
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
@@ -65,7 +65,7 @@ _Google Home_
 
 Supported traits: action.devices.traits.OnOff,
 
-* Light
+* **Light**
 
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
