@@ -21,7 +21,6 @@ Supported traits: action.devices.traits.OnOff,
 _Alexa_
  1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
  2. [Alexa.PlaybackController](https://developer.amazon.com/docs/device-apis/alexa-playbackcontroller.html)
-   "supportedOperations":[Play,Pause,Stop,StartOver,Previous,Next,Rewind,FastForward]
  3. [Alexa.InputController](https://developer.amazon.com/docs/device-apis/alexa-inputcontroller.html)
  4. [Alexa.ChannelController](https://developer.amazon.com/docs/device-apis/alexa-channelcontroller.html)
  4. [Alexa.Speaker](https://developer.amazon.com/docs/device-apis/alexa-speaker.html)
