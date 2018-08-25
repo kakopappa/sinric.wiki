@@ -77,3 +77,17 @@ _Google Home_
  1. [action.devices.types.LIGHT](https://developers.google.com/actions/smarthome/guides/light)
 
 Supported traits: action.devices.traits.OnOff, action.devices.traits.Brightness, action.devices.traits.ColorTemperature,action.devices.traits.ColorSpectrum
+
+
+* **Projector**
+
+_Alexa_
+ 1. [Alexa.PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
+ 2. [Alexa.PercentageController](https://developer.amazon.com/docs/device-apis/alexa-percentagecontroller.html)
+ 3. [Alexa.ChannelController](https://developer.amazon.com/docs/device-apis/alexa-channelcontroller.html)
+  
+
+_Google Home_
+ 1.  [action.devices.types.SWITCH](https://developers.google.com/actions/smarthome/guides/switch)
+
+Supported traits: action.devices.traits.OnOff,
