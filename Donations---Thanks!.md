@@ -31,3 +31,14 @@ Daniel Aspinall x2
 Sergey Zhelyabovskiy
 
 Alan McCormack
+
+Janusz Smyl
+
+Charles Gluck
+
+Rodrigo Cervantes
+
+Daniel acosta
+
+Heiko Reese
+
