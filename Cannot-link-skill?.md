@@ -7,5 +7,7 @@
 4. Read below issues and read comments.
 
 https://github.com/kakopappa/sinric/issues/117
+
 https://github.com/kakopappa/sinric/issues/139
+
 https://github.com/kakopappa/sinric/issues/130
