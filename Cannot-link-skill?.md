@@ -2,9 +2,7 @@
 
 2. If you have multiple Alexa account. Use the primary one
 
-3. Try logging in using PC
-
-4. Read below issues and read comments.
+3. Read below issues and read comments.
 
 https://github.com/kakopappa/sinric/issues/117
 
