@@ -1,4 +1,4 @@
-1. Make sure you are in one of supported countires
+1. Use Windows PC to login and link the Skill. Goto [https://alexa.amazon.com](https://alexa.amazon.com)
 
 2. If you have multiple Alexa account. Use the primary one
 
