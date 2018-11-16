@@ -7,6 +7,6 @@ Cannot link skill ?
 
 **Google Home**
 
-1. Google Home gets disconnected every 24 hours 
+Google Home gets disconnected every 24 hours 
 
-2. Make sure to to setup Google Home and enabled homegraph API as stated in step 24.
+1. Make sure to to setup Google Home and enabled homegraph API as stated in step 24.
