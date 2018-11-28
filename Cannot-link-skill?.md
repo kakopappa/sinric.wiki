@@ -1,6 +1,6 @@
 1. Try linking using the desktop browser. Goto
 
-alexa.amazon.com
+https://alexa.amazon.com
 
 2. Make sure you are in one of supported countires
 
