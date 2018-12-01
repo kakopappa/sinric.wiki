@@ -50,6 +50,33 @@ Response:
     `]`
 `}`
 
-3. Sending a command to a device
+3. Set device settings
 
-TODO
+`curl --request POST \`
+  `--url https://sinric.com/api/v1/updateDeviceSettings \`
+  `--header 'cache-control: no-cache' \`
+  `--header 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \`
+  `--form action=setPowerState \`
+  `--form value=OFF \`
+  `--form deviceId=xxx \`
+  `--form apikey=xxx`
+  
+  `curl --request POST \`
+  `--url https://sinric.com/api/v1/updateDeviceSettings \`
+  `--header 'cache-control: no-cache' \`
+  `--header 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \`
+  `--form action=setBrightness \`
+  `--form value=42 \`
+  `--form deviceId=xxx \`
+  `--form apikey=xxx`
+  
+  `curl --request POST \`
+  `--url https://sinric.com/api/v1/updateDeviceSettings \`
+  `--header 'cache-control: no-cache' \`
+  `--header 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \`
+  `--form action=setTemperature \`
+  `--form value=24.0 \`
+  `--form deviceId=xxx \`
+  `--form apikey=xxx \`
+  `--form scale=CELSIUS`
+
