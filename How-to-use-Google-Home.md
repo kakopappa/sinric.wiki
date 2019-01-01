@@ -1,5 +1,7 @@
 How to use Google Home
 
+**Zoom if you cannot read 👓 **
+
 1. Create a Sinric.com account if you do not have one already
 
 2. Go to [https://console.actions.google.com/](https://console.actions.google.com/)
