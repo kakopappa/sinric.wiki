@@ -81,12 +81,12 @@ This will deploy and now you can start testing
 
 22. Click Login. Now you should be presented with link successful message.
 
-**If you receive redirect error blah blah That's all we know.** Click Done. Login again then you will see success .
+**If you receive redirect error blah blah That's all we know.** Click Done. Login again then you will see success.
 
 23. Here is how to connect and control example for ESP devices.
 https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_switch_example.ino
 
-24. **Google Home Graph (Optional but important).**
+24. **Google Home Graph.**
 Every time when you add a new device or remove an existing device in Sinric, Sinric must notify the Google about the change via "Request Sync" command. For Sinric to contact Google it requires an API key from Google. 
 
 https://developers.google.com/actions/smarthome/create-app#agentUserId go to "Request Sync" section. Complete the steps mentioned there and update Sinric's Google HomeGraph API section that is available on the homepage.
