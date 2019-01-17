@@ -50,4 +50,14 @@ Stefano Bertoni
 
 Mirko Melone
 
+visiomatic International
 
+Jaime Delgado
+
+David Antonio
+
+Philipp Eckert
+
+Rudi Pirani
+
+Renaud SALMON
