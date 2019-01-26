@@ -83,7 +83,13 @@ This will deploy and now you can start testing
 
 24. Click Login. Now you should be presented with link successful message.
 
-**If you receive redirect error blah blah That's all we know.** Click Done. Login again then you will see success.
+**If you receive redirect error.** Click Done. 
+
+"401. That’s an error. 
+Your client does not have permission to the requested URL /services/auth/handoffs/auth/complete?state=[removed for security reasons]&code=GkVB27sY&return_url=comgoogleopa://settings/handoff. That’s all we know. "
+
+1. Login again then you will see success.
+2. iOS Home Screen -> Settings -> Safari -> Tap "Clear History and Website Data" and try again.
 
 25. Here is how to connect and control example for ESP devices.
 https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_switch_example.ino
