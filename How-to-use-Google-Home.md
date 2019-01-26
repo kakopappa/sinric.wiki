@@ -72,24 +72,23 @@ Click Done.
 
 This will deploy and now you can start testing 
 
-19. Open your **Google Home** mobile app. If you do not have it you must install it. Click **Profile** icon
+20. Open your **Google Home** mobile app. If you do not have it you must install it. Click **Profile** icon
+![Sinric Step 20](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17-1.png)
 
-![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17-1.png)
+21. Click **Assistant** and select  **Home Control**
+![Sinric Step 21](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17-2.png)
 
-20. Click **Assistant** and select  **Home Control**
-![Sinric Step 20](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17-2.png)
+22. Now you should see **Sinric** (or the name of the action you entered earlier)
+![Sinric Step 22](https://github.com/kakopappa/sinric/blob/master/google_home_images/step18.png)
 
-21. Now you should see **Sinric** (or the name of the action you entered earlier)
-![Sinric Step 21](https://github.com/kakopappa/sinric/blob/master/google_home_images/step18.png)
+23. Click on **Sinric**. Use your sinric.com credentials to log in.
+![Sinric Step 23](https://github.com/kakopappa/sinric/blob/master/google_home_images/step19.png)
 
-21. Click on **Sinric**. Use your sinric.com credentials to log in.
-![Sinric Step 22](https://github.com/kakopappa/sinric/blob/master/google_home_images/step19.png)
-
-22. Click Login. Now you should be presented with link successful message.
+24. Click Login. Now you should be presented with link successful message.
 
 **If you receive redirect error blah blah That's all we know.** Click Done. Login again then you will see success.
 
-23. Here is how to connect and control example for ESP devices.
+25. Here is how to connect and control example for ESP devices.
 https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_switch_example.ino
 
 24. **Google Home Graph.**
@@ -100,4 +99,5 @@ https://developers.google.com/actions/smarthome/create-app#agentUserId go to "Re
 **Without this when you add or remove a device you must sync in order to see the change you made in the Google Home app** to do that
 
 1. You must unlink the account and relink the account. 
+
 2. You can ask Google Home to sync eg: "hey, google sync my devices"
