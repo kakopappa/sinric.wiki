@@ -75,6 +75,7 @@ This will deploy and now you can start testing
 20. Open your **Google Home** mobile app. If you do not have it you must install it. Click **Profile** icon
 ![Sinric Step 20](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17-1.png)
 
+
 21. Click **Assistant** and select  **Home Control**
 ![Sinric Step 21](https://github.com/kakopappa/sinric/blob/master/google_home_images/step17-2.png)
 
