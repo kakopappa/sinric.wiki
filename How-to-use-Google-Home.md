@@ -89,6 +89,7 @@ This will deploy and now you can start testing
 Your client does not have permission to the requested URL /services/auth/handoffs/auth/complete?state=[removed for security reasons]&code=GkVB27sY&return_url=comgoogleopa://settings/handoff. That’s all we know. "
 
 Solution 1. Link again then you will see success message.
+
 Solution 2. iOS Home Screen -> Settings -> Safari -> Tap "Clear History and Website Data" and try again.
 
 
