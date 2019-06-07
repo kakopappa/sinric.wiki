@@ -99,7 +99,10 @@ https://github.com/kakopappa/sinric/blob/master/arduino_examples/google_home_swi
 24. **Google Home Graph.**
 Every time when you add a new device or remove an existing device in Sinric, Sinric must notify the Google about the change via "Request Sync" command. For Sinric to contact Google it requires an API key from Google. 
 
-https://developers.google.com/actions/smarthome/create-app#agentUserId go to "Request Sync" section. Complete the steps mentioned there and update Sinric's Google HomeGraph API section that is available on the homepage.
+Goto https://developers.google.com/actions/smarthome/develop/request-sync
+
+Select "Sinric" (your project name) from top.
+Select "HomeGraph API" and enable if not presented automatically.
 
 **Without this when you add or remove a device you must sync in order to see the change you made in the Google Home app** to do that
 
