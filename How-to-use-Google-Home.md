@@ -101,9 +101,6 @@ Every time when you add a new device or remove an existing device in Sinric, Sin
 
 Goto https://developers.google.com/actions/smarthome/develop/request-sync
 
-Select "Sinric" (your project name) from top.
-Select "HomeGraph API" and enable if not presented automatically.
-
 **Without this when you add or remove a device you must sync in order to see the change you made in the Google Home app** to do that
 
 1. You must unlink the account and relink the account. 
