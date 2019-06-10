@@ -67,8 +67,7 @@ Token URL: https://google.sinric.com/token
 
 Click Done.
 
-19. **Click Test** Very importantly. Otherwise, action does not appear in the the app
-![Sinric Step 19](https://github.com/kakopappa/sinric/blob/master/google_home_images/step16.png)
+19. Go back to "Account Linking" and click **Test**. This is very important. Otherwise, action does not appear in the app
 
 This will deploy and now you can start testing 
 
