@@ -1,6 +1,6 @@
 **Adding ArduinoJson**
 
-Download the zip file from https://github.com/bblanchon/ArduinoJson/releases/tag/v5.13.2 (6.x versions are not compatible)
+Download the zip file from https://github.com/bblanchon/ArduinoJson/releases/tag/
 
 Arduino IDE -> Sketch - Include Library -> Add Zip Library
 
